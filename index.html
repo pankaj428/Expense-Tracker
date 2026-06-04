@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+
+    <header class="header">
+
+        <div class="logo-section">
+
+            <div class="logo-icon">
+                <i class="bi bi-wallet2"></i>
+            </div>
+
+            <div>
+                <h1>Expense Tracker</h1>
+                <p>Manage your income and expenses</p>
+            </div>
+
+        </div>
+
+        <button class="theme-btn">
+            <i class="bi bi-brightness-high"></i>
+        </button>
+
+    </header>
+
+
+    <!-- Summary Cards -->
+
+    <section class="summary">
+
+        <!-- Balance -->
+
+        <div class="card balance-card">
+
+            <div class="card-top">
+                <h3>Total Balance</h3>
+
+                <div class="card-icon">
+                    <i class="bi bi-wallet2"></i>
+                </div>
+            </div>
+
+            <h1 id="balance">₹15,450</h1>
+
+        </div>
+
+
+        <!-- Income -->
+
+        <div class="card income-card">
+
+            <div class="income-icon">
+                <i class="bi bi-arrow-up"></i>
+            </div>
+
+            <h3>Total Income</h3>
+
+            <h2 id="income">₹0</h2>
+
+        </div>
+
+
+        <!-- Expense -->
+
+        <div class="card expense-card">
+
+            <div class="expense-icon">
+                <i class="bi bi-arrow-down"></i>
+            </div>
+
+            <h3>Total Expense</h3>
+
+            <h2 id="expense">₹0</h2>
+
+        </div>
+
+    </section>
+
+
+    <!-- Add Transaction -->
+
+    <section class="transaction-form">
+
+        <div class="section-title">
+
+            <div class="title-icon">
+                <i class="bi bi-plus-circle-fill"></i>
+            </div>
+
+            <h2>Add New Transaction</h2>
+
+        </div>
+
+        <form id="expenseForm">
+
+            <div class="form-group">
+
+                <label>Description</label>
+
+                <input
+                    type="text"
+                    id="description"
+                    placeholder="Enter description">
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Amount (₹)</label>
+
+                <input
+                    type="number"
+                    id="amount"
+                    placeholder="Enter amount">
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Type</label>
+
+                <select id="type">
+
+                    <option value="income">
+                        Income
+                    </option>
+
+                    <option value="expense">
+                        Expense
+                    </option>
+
+                </select>
+
+            </div>
+
+            
+
+            <button
+                type="submit"
+                class="add-btn">
+
+                <i class="bi bi-plus-lg"></i>
+                Add Transaction
+
+            </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Transaction History -->
+
+    <section class="history">
+
+        <div class="history-header">
+
+            <div class="section-title">
+
+                <div class="title-icon">
+                    <i class="bi bi-journal-text"></i>
+                </div>
+
+                <h2>Transaction History</h2>
+
+            </div>
+
+            <div class="filter">
+
+                <label>Filter:</label>
+
+                <select id="filter">
+
+                    <option value="all">All</option>
+                    <option value="income">Income</option>
+                    <option value="expense">Expense</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+
+        <!-- Dynamic Transactions -->
+
+        <div id="transactionList">
+
+            <!-- Transaction -->
+
+            <!-- <div class="transaction income">
+
+                <div class="transaction-left">
+
+                    <div class="transaction-icon">
+                        <i class="bi bi-briefcase-fill"></i>
+                    </div>
+
+                    <div>
+
+                        <h3>Salary</h3>
+
+                        <small>
+                            May 20, 2025
+                        </small>
+
+                    </div>
+
+                </div> -->
+
+                <!-- <div class="transaction-right">
+
+                    <span class="income-amount">
+                        + ₹20,000
+                    </span>
+
+                    <button class="delete-btn">
+                        <i class="bi bi-trash-fill"></i>
+                    </button>
+
+                </div>
+
+            </div> -->
+
+
+            <!-- Expense Example -->
+
+            <!-- <div class="transaction expense">
+
+                <div class="transaction-left">
+
+                    <div class="transaction-icon">
+                        <i class="bi bi-cart-fill"></i>
+                    </div>
+
+                    <div>
+
+                        <h3>Groceries</h3>
+
+                        <small>
+                            May 19, 2025
+                        </small>
+
+                    </div>
+
+                </div> -->
+
+                <!-- <div class="transaction-right">
+
+                    <span class="expense-amount">
+                        - ₹1,250
+                    </span>
+
+                    <button class="delete-btn">
+                        <i class="bi bi-trash-fill"></i>
+                    </button>
+
+                </div> -->
+
+            <!-- </div> -->
+
+        </div>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
